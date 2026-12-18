@@ -1,0 +1,64 @@
+/* ==========================================================================
+   GLOBAL COLOR + TEXT STYLES
+   Change a value here and it updates the whole site.
+   Palette: forest green is the main colour, cream is the supporting colour.
+   ========================================================================== */
+:root {
+  /* Forest scale (main colour) */
+  --forest-950: #06120d;
+  --forest-900: #0a1d15;
+  --forest-800: #0f2a1f;
+  --forest-700: #17402f;
+  --forest-600: #1f5740;
+  --forest-500: #2b7455;
+
+  /* Cream scale (supporting colour) */
+  --cream-100: #f2ecdc;
+  --cream-200: #e4dcc6;
+  --cream-400: #b3ae9b;
+
+  /* Semantic roles: use these in components, not the raw scales */
+  --bg: var(--forest-950);
+  --surface: var(--forest-900);
+  --panel: var(--forest-700);
+  --ink: var(--cream-100);
+  --ink-dim: var(--cream-400);
+  --on-cream: var(--forest-950);
+  --rule: rgba(242, 236, 220, 0.16);
+  --rule-strong: rgba(242, 236, 220, 0.42);
+
+  /* Type */
+  --font: "Inter Tight", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --fs-label: 0.875rem;
+  --fs-body: 1rem;
+  --fs-lead: clamp(1.1875rem, 1.5vw, 1.5rem);
+  --fs-h3: clamp(1.25rem, 2vw, 1.75rem);
+  --fs-h2: clamp(2.25rem, 5.4vw, 5rem);
+  --fs-display: clamp(2.75rem, 8.5vw, 8rem);
+
+  /* Layout */
+  --pad: clamp(20px, 4vw, 56px);
+  --gap: clamp(12px, 1.6vw, 24px);
+  --max: 1600px;
+  --header-h: 72px;
+
+  /* Motion */
+  --ease: cubic-bezier(0.2, 0.7, 0.1, 1);
+}
+
+/* Text styles (global, reusable) */
+.t-label   { font-size: var(--fs-label); font-weight: 500; letter-spacing: 0.01em; color: var(--ink-dim); }
+.t-body    { font-size: var(--fs-body); line-height: 1.65; color: var(--ink-dim); max-width: 62ch; }
+.t-lead    { font-size: var(--fs-lead); line-height: 1.4; font-weight: 400; letter-spacing: -0.01em; max-width: 36ch; }
+.t-h3      { font-size: var(--fs-h3); line-height: 1.15; font-weight: 600; letter-spacing: -0.02em; }
+.t-h2      { font-size: var(--fs-h2); line-height: 0.98; font-weight: 600; letter-spacing: -0.045em; }
+.t-display { font-size: var(--fs-display); line-height: 0.92; font-weight: 700; letter-spacing: -0.05em; }
+
+/* Self-hosted font (no external requests) */
+@font-face {
+  font-family: "Inter Tight";
+  src: url("../assets/fonts/inter-tight-latin-wght-normal.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
